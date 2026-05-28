@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa Artemis</title>
+  <meta name="description" content="Conheça o Programa Artemis da NASA — missões, foguete SLS, tripulação e linha do tempo da volta à Lua depois de 50 anos.">
+
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">ARTEMIS</a>
+
+      <!-- Botão hamburguer (mobile) -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+              aria-controls="navbarMenu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links do menu -->
+<div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#foguete">Foguete SLS</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="#orion">Cápsula Orion</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hls">Starship HLS</a></li>
+          
+          <li class="nav-item"><a class="nav-link" href="#missoes">Missões</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tripulacao">Tripulação</a></li>
+          <li class="nav-item"><a class="nav-link" href="#timeline">Linha do Tempo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section id="inicio" class="hero-section text-white">
+
+    <!-- Imagem de fundo -->
+    <div class="hero-imagem-bg">
+      <img src="images/lua-terra.png" class="hero-img-bg" alt="Lua e Terra vistas do espaço">
+      <div class="hero-img-overlay"></div>
+    </div>
+
+    <!-- Conteúdo centralizado -->
+    <div class="container hero-content text-center">
+
+      <p class="hero-label">NASA</p>
+
+      <h1 class="hero-title">
+        Programa<br>
+        Artemis <span class="destaque"></span>
+      </h1>
+
+      <p class="hero-sub">
+        O primeiro voo tripulado ao redor da Lua em mais de 50 anos, concluído em 10 de abril de 2026.
+      </p>
+
+      <a href="#sobre" class="btn-hero">Explorar Missão</a>
+
+    </div> </section>
+
+
+  <!-- SOBRE -->
+  <section id="sobre" class="py-5 secao-sobre">
+    <div class="container">
+
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">O que é o Programa Artemis?</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="row align-items-start g-5 mt-2">
+
+        <!-- Texto explicativo -->
+        <div class="col-lg-7">
+          <p>
+            O <strong>Programa Artemis</strong> é a iniciativa da NASA para levar humanos de volta à Lua pela primeira vez desde 1972. O nome é uma homenagem à deusa grega da Lua, e irmã gêmea de Apolo, referência direta ao programa que levou os primeiros humanos à superfície lunar nas décadas de 60 e 70.
+          </p>
+          <p>
+            Mas desta vez a missão vai além de uma visita: o objetivo é instalar uma <strong>presença permanente na órbita lunar</strong> com a estação Gateway, e eventualmente usar a Lua como trampolim para missões tripuladas a <strong>Marte</strong>. Com custo estimado de <strong>US$ 93 bilhões</strong> entre 2012 e 2025, é um dos programas espaciais mais caros da história.
+          </p>
+          <p>
+            A Artemis II, concluída em abril de 2026, foi um marco histórico: quatro astronautas orbitaram a Lua e bateram o recorde de <strong>distância máxima percorrida por humanos no espaço</strong>, chegando a 407.015 km da Terra, superando o recorde anterior da Apollo 13 que durava desde 1970.
+          </p>
+        </div>
+
+        <!-- Cards com dados numéricos do programa -->
+        <div class="col-lg-5">
+          <div class="row g-3 text-center">
+            <div class="col-6">
+              <div class="card-info" style="--delay:0">
+                <div class="numero">2</div>
+                <div class="descricao">Missões concluídas</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card-info" style="--delay:1">
+                <div class="numero">4</div>
+                <div class="descricao">Astronautas na Artemis II</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card-info" style="--delay:2">
+                <div class="numero">407k</div>
+                <div class="descricao">km — recorde de distância</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card-info" style="--delay:3">
+                <div class="numero">10</div>
+                <div class="descricao">Dias de missão (Artemis II)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOGUETE SLS -->
+  <section id="foguete" class="py-5 secao-foguete">
+    <div class="container">
+
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">O Foguete SLS</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-5 text-center">
+          <div class="foguete-img-wrap">
+            <img src="images/foguete-sls.jpg" alt="Diagrama do Foguete SLS" class="foguete-img">
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <h3 class="foguete-subtitulo">Space Launch System</h3>
+
+          <p>
+            O <strong>SLS</strong> é o foguete mais potente já construído pela NASA. Com <strong>98 metros de altura</strong> e geração de empuxo de <strong>39,1 meganewtons</strong> no lançamento, ele supera até o lendário Saturn V da era Apollo. É o único foguete capaz de enviar a Orion, astronautas e carga diretamente à Lua em um único lançamento.
+          </p>
+          <p>
+            O foguete queima <strong>2.760 kg de combustível por segundo</strong> nos segundos iniciais do lançamento, com os quatro motores RS-25 (herdados do Space Shuttle) operando simultaneamente junto com os dois boosters laterais de combustível sólido.
+          </p>
+
+          <div class="componentes-grid mt-3">
+            <div class="componente-item" style="--delay:0">
+              <span class="componente-nome">Sistema de Aborto de Lançamento (LAS)</span>
+              <span class="componente-desc">Torre de escape no topo da cápsula. Em caso de emergência, pode ejetar a Orion para longe do foguete em menos de 0,3 segundos, usando motores sólidos de 40.000 kgf.</span>
+            </div>
+            <div class="componente-item" style="--delay:1">
+              <span class="componente-nome">Cápsula Orion (CM + ESM)</span>
+              <span class="componente-desc">Módulo de comando (fabricado pela Lockheed Martin) e módulo de serviço europeu (ESA/Airbus). É onde os astronautas viajam, dormem e trabalham durante toda a missão.</span>
+            </div>
+            <div class="componente-item" style="--delay:2">
+              <span class="componente-nome">Estágio Superior — ICPS</span>
+              <span class="componente-desc">Interim Cryogenic Propulsion Stage, com motor RL-10 e empuxo de 110 kN. Responsável pela injeção translunnar (TLI), o "empurrão" que manda a Orion em direção à Lua.</span>
+            </div>
+            <div class="componente-item" style="--delay:3">
+              <span class="componente-nome">Core Stage (Tubo Laranja)</span>
+              <span class="componente-desc">Tanques criogênicos de hidrogênio líquido (LH₂) e oxigênio líquido (LOX) com 65 metros de comprimento. Alimenta os quatro motores RS-25 que operam continuamente por ~8 minutos após a decolagem.</span>
+            </div>
+            <div class="componente-item" style="--delay:4">
+              <span class="componente-nome">Boosters Laterais (SRBs)</span>
+              <span class="componente-desc">Dois propulsores de combustível sólido de cinco segmentos, derivados do Space Shuttle. Cada um gera ~15,9 MN de empuxo, fornecendo ~75% do impulso total no lançamento. São descartados ~126 segundos após o liftoff.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORION -->
+  <section id="orion" class="py-5 secao-orion">
+    <div class="container">
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">A Cápsula Orion</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="wrapper-img-superior mb-5">
+        <img src="images/orion.jpg" alt="Cápsula Orion no Espaço" class="img-superior-secao">
+      </div>
+
+      <div class="row align-items-center g-5 mt-2">
+        <div class="col-lg-6">
+          <h3 class="foguete-subtitulo">Nave de Próxima Geração</h3>
+          <p style="text-align: justify;">
+            A <strong>Orion</strong> é a espaçonave projetada para levar os astronautas da Artemis com segurança ao espaço profundo, orbitar a Lua e garantir o retorno à Terra enfrentando reentradas atmosféricas extremas.
+          </p>
+          <p style="text-align: justify;">
+            Diferente das cápsulas do passado, ela possui aviônica modular de ponta, sistemas avançados de suporte de vida de longa duração e capacidade de operar de forma autônoma por semanas acoplada a estações espaciais.
+          </p>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="orion-componentes">
+            <div class="orion-card">
+              <span class="componente-nome">Módulo de Comando (CM)</span>
+              <span class="componente-desc">Alojamento pressurizado construído pela Lockheed Martin para até 4 astronautas. Contém os computadores de bordo, painéis de controle e o escudo térmico vital de 5 metros de diâmetro.</span>
+            </div>
+            <div class="orion-card">
+              <span class="componente-nome">Módulo de Serviço Europeu (ESM)</span>
+              <span class="componente-desc">Fornecido pela ESA (Airbus). É o "coração" da nave, contendo os quatro painéis solares em formato de cruz, tanques de água, oxigênio e o motor principal de manobra orbital.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STARSHIP HLS -->
+<section id="hls" class="py-5 secao-hls">
+    <div class="container">
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">Starship HLS</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="row align-items-center g-5 mt-2">
+
+        <div class="col-lg-5 text-center">
+          <div class="wrapper-img-lateral">
+            <img src="images/starship.jpg" alt="Starship HLS na Superfície Lunar" class="img-lateral-secao">
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          
+          <div class="hls-texto-topo">
+            <h3 class="foguete-subtitulo">O Sistema de Pouso Humano</h3>
+            <p style="text-align: justify;">
+              Desenvolvido pela <strong>SpaceX</strong>, o <strong>Starship HLS</strong> (Human Landing System) é a variante modificada para fins lunares da nave Starship. Ele será responsável por fazer a transição final dos astronautas entre a órbita lunar e a superfície.
+            </p>
+            <p style="text-align: justify;">
+              Na missão Artemis III, a cápsula Orion se acoplará ao Starship HLS no espaço. Dois astronautas passarão para o HLS, que descerá até o Polo Sul lunar, servindo também como base de habitação durante a estadia na superfície.
+            </p>
+          </div>
+
+          <div class="hls-caracteristicas mt-4">
+            <div class="hls-card">
+              <span class="astronauta-role">Propulsão Avançada</span>
+              <div class="astronauta-nome">Motores Raptor</div>
+              <p class="astronauta-desc">Alimentado por metano e oxigênio líquidos. Para o pouso lunar, conta com propulsores de alta altitude instalados no meio do corpo para evitar levantar nuvens destrutivas de poeira (regolito) no solo.</p>
+            </div>
+            
+            <div class="hls-card" style="margin-top: 20px;">
+              <span class="astronauta-role">Arquitetura de Escala</span>
+              <div class="astronauta-nome">Espaço Interno Massivo</div>
+              <p class="astronauta-desc">Diferente do minúsculo Módulo Lunar da Apollo, o HLS oferece um volume interno gigantesco para laboratórios, airlocks de última geração e espaço confortável para repouso da tripulação.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSÕES -->
+  <section id="missoes" class="py-5 secao-missoes">
+    <div class="container">
+
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">As Missões</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="row g-4 mt-2">
+
+        <!-- Artemis I -->
+        <div class="col-md-4">
+          <div class="card h-100 card-missao" style="--delay:0">
+            <div class="card-missao-header header-azul">
+              <span class="missao-numero">I</span>
+              <h3 class="mb-0">Artemis I</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                Primeiro voo de teste do SLS, <strong>sem tripulação</strong>. A nave percorreu 2,25 milhões de km ao longo de 25 dias e 10 horas, orbitando a Lua e testando todos os sistemas críticos, incluindo o escudo térmico que suportou reentrada a 2.760°C.
+              </p>
+              <p>
+                Foram enviados também 10 <strong>CubeSats científicos</strong> para experimentos em órbita lunar.
+              </p>
+            </div>
+            <div class="card-footer card-footer-status">
+              <span class="status status-concluida">✓ Concluída — Nov 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artemis II -->
+        <div class="col-md-4">
+          <div class="card h-100 card-missao" style="--delay:1">
+            <div class="card-missao-header header-verde">
+              <span class="missao-numero">II</span>
+              <h3 class="mb-0">Artemis II</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                O primeiro voo <strong>tripulado</strong> desde a Apollo 17 (1972). Quatro astronautas completaram uma volta ao redor da Lua em <strong>9 dias e 22 horas</strong>, atingindo o recorde histórico de <strong>407.015 km</strong> de distância da Terra.
+              </p>
+              <p>
+                A missão testou os sistemas de suporte de vida da Orion com humanos pela primeira vez e fotografou a superfície lunar em alta resolução.
+              </p>
+            </div>
+            <div class="card-footer card-footer-status">
+              <span class="status status-concluida">✓ Concluída — Abr 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artemis III -->
+        <div class="col-md-4">
+          <div class="card h-100 card-missao" style="--delay:2">
+            <div class="card-missao-header header-laranja">
+              <span class="missao-numero">III</span>
+              <h3 class="mb-0">Artemis III</h3>
+            </div>
+            <div class="card-body">
+              <p>
+                A missão mais aguardada: o <strong>primeiro pouso humano na Lua desde 1972</strong>. O alvo é o <strong>Polo Sul lunar</strong>, onde existe evidência de gelo de água em crateras permanentemente sombreadas, recurso fundamental para bases futuras.
+              </p>
+              <p>
+                O pouso será feito via <strong>Starship HLS</strong> (SpaceX), que vai buscar os astronautas da Orion na órbita lunar.
+              </p>
+            </div>
+            <div class="card-footer card-footer-status">
+              <span class="status status-futura">Prevista para 2027</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- TRIPULAÇÃO -->
+  <section id="tripulacao" class="py-5 secao-tripulacao">
+    <div class="container">
+
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">Tripulação — Artemis II</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="row mt-4 mb-4">
+        <div class="col-12">
+          <div class="wrapper-img-principal">
+            <img
+              src="images/artemis_crew.jpg"
+              alt="Tripulação Artemis II"
+              class="img-principal-tripulacao"
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mt-2">
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-astronauta" style="--delay:0">
+            <img src="images/reid_wiseman.jpg" alt="Reid Wiseman" class="astronauta-foto">
+            
+            <span class="astronauta-role">Comandante</span>
+            <div class="astronauta-nome">Reid Wiseman</div>
+            <div class="astronauta-agencia">NASA — EUA</div>
+            <p class="astronauta-desc">
+              Engenheiro aeroespacial e piloto de testes naval. Antes da Artemis II, já havia passado 165 dias a bordo da ISS. Liderou a missão e foi responsável pelo controle da Orion durante toda a viagem.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-astronauta" style="--delay:1">
+            <img src="images/victor_glover.jpg" alt="Victor Glover" class="astronauta-foto">
+            
+            <span class="astronauta-role">Piloto</span>
+            <div class="astronauta-nome">Victor Glover</div>
+            <div class="astronauta-agencia">NASA — EUA</div>
+            <p class="astronauta-desc">
+              Piloto de caça naval com mais de 3.000 horas de voo. Na Artemis II, tornou-se o <strong>primeiro astronauta negro a viajar além da órbita terrestre baixa</strong>, um marco histórico para a exploração espacial.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-astronauta" style="--delay:2">
+            <img src="images/christina_koch.jpg" alt="Christina Koch" class="astronauta-foto">
+            
+            <span class="astronauta-role">Especialista de Missão</span>
+            <div class="astronauta-nome">Christina Koch</div>
+            <div class="astronauta-agencia">NASA — EUA</div>
+            <p class="astronauta-desc">
+              Detentora do recorde mundial de <strong>maior permanência contínua de uma mulher no espaço</strong> (328 dias na ISS). Na Artemis II, tornou-se a primeira mulher a viajar ao redor da Lua.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card-astronauta" style="--delay:3">
+            <img src="images/jeremy_hansen.jpg" alt="Jeremy Hansen" class="astronauta-foto">
+            
+            <span class="astronauta-role">Especialista de Missão</span>
+            <div class="astronauta-nome">Jeremy Hansen</div>
+            <div class="astronauta-agencia">CSA — Canadá</div>
+            <p class="astronauta-desc">
+              Primeiro canadense a viajar além da órbita terrestre baixa. Ex-piloto de caça da Força Aérea Real Canadense, foi selecionado pela <strong>Agência Espacial Canadense (CSA)</strong> para integrar a missão como retribuição pelo financiamento do braço robótico Canadarm3 para a estação Gateway.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- LINHA DO TEMPO -->
+  <section id="timeline" class="py-5 secao-timeline">
+    <div class="container">
+
+      <div class="secao-header mb-2">
+        <h2 class="titulo-secao">Linha do Tempo</h2>
+      </div>
+      <hr class="divisor">
+
+      <div class="timeline mt-4">
+
+        <div class="tl-item destaque" style="--delay:0">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">Dez 2017</span>
+            <h4>Diretiva Espacial nº 1</h4>
+            <p>O governo dos EUA assina a Space Policy Directive-1, estabelecendo oficialmente o objetivo de retornar humanos à Lua. O programa recebe o nome "Artemis" em 2019.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:1">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">2019 — 2021</span>
+            <h4>Montagem e Testes do SLS</h4>
+            <p>Período de construção e testes intensivos. Em março de 2021, o SLS completa o "Green Run", primeiro teste de queima completa dos 4 motores RS-25 juntos, gerando 780 toneladas de empuxo.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:2">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">Ago 2022</span>
+            <h4>Tentativas Abortadas</h4>
+            <p>Duas tentativas de lançamento são suspensas: a primeira por problema no sensor de temperatura de um dos motores RS-25, a segunda por vazamento de hidrogênio durante o abastecimento.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:3">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">16 Nov 2022</span>
+            <h4>Lançamento da Artemis I</h4>
+            <p>Às 01h47 (horário de Brasília), o SLS decola do Kennedy Space Center com sucesso. A missão não-tripulada dura 25 dias e valida todos os sistemas da Orion. Splashdown no Pacífico em 11 de dezembro de 2022.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:4">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">Abr 2023</span>
+            <h4>Anúncio da Tripulação</h4>
+            <p>A NASA apresenta os quatro astronautas da Artemis II: Reid Wiseman (comandante), Victor Glover (piloto), Christina Koch e Jeremy Hansen da CSA. É a primeira tripulação lunar em mais de 50 anos.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:5">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">Jan 2026</span>
+            <h4>SLS Vai ao Pad 39B</h4>
+            <p>O foguete sai do Vehicle Assembly Building (VAB) e rola até o Launch Pad 39B a 1,6 km/h, o mesmo complexo usado pelas missões Apollo. Uma semana depois, um problema com hélio no estágio superior faz o foguete voltar ao VAB para ajustes.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:6">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">1 Abr 2026</span>
+            <h4>Lançamento da Artemis II</h4>
+            <p>Às 18h35 EDT, o SLS decola com os quatro astronautas a bordo. O foguete consome 2.760 kg de combustível por segundo nos primeiros instantes. Doze minutos após o lançamento, a Orion está em órbita terrestre.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:7">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">6 Abr 2026</span>
+            <h4>Recorde Histórico de Distância</h4>
+            <p>Às 13h56 EDT, a tripulação atinge 407.015 km da Terra, o ponto mais distante que humanos já estiveram no espaço, superando o recorde da Apollo 13 que resistiu por 56 anos. Horas depois, orbitam a Lua e fazem observações científicas da superfície.</p>
+          </div>
+        </div>
+
+        <div class="tl-item destaque" style="--delay:8">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">10 Abr 2026</span>
+            <h4>Splashdown e Retorno</h4>
+            <p>A Orion reentrou na atmosfera a 40.000 km/h, gerando 2.760°C no escudo térmico. Às 17h07 PDT, splashdown no Pacífico, a 64 km de San Diego. A tripulação foi resgatada por helicóptero e levada ao USS John P. Murtha.</p>
+          </div>
+        </div>
+
+        <div class="tl-item" style="--delay:9">
+          <div class="tl-ponto"></div>
+          <div class="tl-conteudo">
+            <span class="tl-data">2027 (planejado)</span>
+            <h4>Artemis III — Pouso no Polo Sul</h4>
+            <p>Próximo passo: o primeiro pouso humano na Lua desde a Apollo 17. A Orion levará a tripulação à órbita lunar e o Starship HLS (SpaceX) descerá à superfície. O alvo é a região do Polo Sul, com suas crateras cheias de gelo de água.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FORMULÁRIO -->
+  <section id="contato" class="py-5 secao-contato">
+    <div class="container">
+      <div class="row g-5 justify-content-center">
+
+        <!-- Lado esquerdo: formulário -->
+        <div class="col-lg-6">
+          <div class="secao-header mb-2">
+            <h2 class="titulo-secao">Envie sua Mensagem</h2>
+          </div>
+
+          <!-- Aviso de sucesso (fica escondido até o envio) -->
+          <div id="aviso-sucesso" class="alerta-sucesso d-none">
+            ✓ Mensagem registrada com sucesso no armazenamento local.
+          </div>
+
+          <!-- Formulário — novalidate porque fazemos validação manual no JS -->
+          <form id="formContato" novalidate>
+            <fieldset>
+
+              <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" class="form-control" id="nome" name="nome"
+                       placeholder="Ex: Maria Silva" required minlength="2">
+                <!-- Mensagem de erro do JS vai aqui -->
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="email" name="email"
+                       placeholder="ex: maria@email.com" required>
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="assunto" class="form-label">Assunto</label>
+                <input type="text" class="form-control" id="assunto" name="assunto"
+                       placeholder="Ex: Dúvida sobre a Artemis III" required>
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-4">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" id="mensagem" name="mensagem"
+                          rows="4" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                <div class="invalid-feedback"></div>
+              </div>
+
+              <button type="submit" class="btn-enviar">Salvar Dados</button>
+
+            </fieldset>
+          </form>
+        </div>
+
+        <!-- Lado direito: lista de registros salvos -->
+        <div class="col-lg-5">
+          <div class="secao-header mb-2">
+            <span class="db-badge">DB</span>
+            <h2 class="titulo-secao">Registros Salvos</h2>
+          </div>
+          <hr class="divisor">
+          <p class="texto-aux mt-3">
+            *Os dados ficam salvos apenas no seu navegador (localStorage). Ao limpar o cache, são apagados.
+          </p>
+
+          <div class="db-toolbar mb-3">
+            <span class="db-contagem" id="db-contagem">0 registro(s)</span>
+            <button class="btn-limpar" id="btn-limpar-db">Apagar tudo</button>
+          </div>
+
+          <div id="db-lista" class="db-lista">
+            <!-- Cards de registros são injetados aqui pelo JS -->
+            <p class="db-vazio" id="db-vazio">Nenhum registro encontrado.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer py-4 text-center">
+    <div class="container">
+      <p class="footer-titulo mb-2">Projeto Artemis Web</p>
+      <p class="footer-nomes mb-1">
+        André Luis Niezio da Costa &nbsp;|&nbsp;
+        Enzo Eduardo Lourenço Ferreira &nbsp;|&nbsp;
+        Gabriel Teles Bruneli
+      </p>
+      <p class="footer-nomes mb-1">
+        Leonardo Corredori Galbieri &nbsp;|&nbsp;
+        Leonardo Henrique Graciano
+      </p>
+      <p class="footer-rodape mb-0">
+        Faculdade Anchieta — Desenvolvimento Web 2026 &nbsp;|&nbsp; Referência: NASA.gov
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Nosso JavaScript -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

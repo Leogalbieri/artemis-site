@@ -1,0 +1,126 @@
+/* =====================================================
+   hero.css — Seção inicial (banner de topo)
+   ===================================================== */
+
+.hero-section {
+  position: relative;
+  min-height: 100vh;      /* ocupa a tela inteira */
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Container da imagem de fundo */
+.hero-imagem-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-img-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+/* Gradiente escuro sobre a imagem para legibilidade do texto */
+.hero-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(8, 13, 26, 0.97) 0%,
+    rgba(8, 13, 26, 0.80) 50%,
+    rgba(8, 13, 26, 0.50) 100%
+  );
+}
+
+/* Conteúdo sobre a imagem */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 100px 0 80px;
+}
+
+/* Linha pequena acima do título principal */
+.hero-label {
+  font-family: var(--fonte-titulo);
+  font-size: 2.85rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--cor-acento);
+  margin-bottom: 40px;
+  font-weight: 600;
+  
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 12px;
+}
+
+/* Título principal — tamanho responsivo com clamp */
+.hero-title {
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: clamp(4.5rem, 11vw, 9rem);
+  line-height: 0.88;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin-bottom: 50px;
+  text-shadow: 0 4px 40px rgba(0,0,0,0.7);
+  
+  transition: color 0.3s ease, -webkit-text-stroke 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Efeito Hover */
+@media (hover: hover) {
+  .hero-title:hover {
+    color: transparent;
+    -webkit-text-stroke: 2px #ffffff;
+    text-shadow: none;
+  }
+}
+
+/* Destaque do "II" em cor laranja */
+.hero-title .destaque {
+  color: var(--cor-acento);
+}
+
+/* Subtítulo em itálico */
+.hero-sub {
+  font-family: var(--fonte-corpo);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #8aa0c0;
+  margin-bottom: 40px;
+  max-width: 520px;
+  
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Botão de chamada para ação */
+.btn-hero {
+  display: inline-block;
+  background-color: var(--cor-acento);
+  color: #fff;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 15px 40px;
+  border: 2px solid var(--cor-acento);
+  transition: background-color 0.25s, color 0.25s;
+}
+
+@media (hover: hover) {
+  .btn-hero:hover {
+    background-color: transparent;
+    color: var(--cor-acento);
+  }
+}

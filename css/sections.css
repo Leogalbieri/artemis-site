@@ -1,0 +1,330 @@
+/* --- Seção SOBRE --- */
+.secao-sobre {
+  background-color: var(--cor-media);
+}
+
+.secao-sobre p {
+  font-size: 1rem;
+  color: #aab8cc;
+  margin-bottom: 1.1rem;
+  text-align: justify;
+}
+
+/* Texto em negrito dentro dos parágrafos */
+.secao-sobre strong {
+  color: #dce6f5;
+}
+
+/* --- Seção FOGUETE SLS --- */
+.secao-foguete {
+  background-color: var(--cor-escura);
+}
+
+/* Caixa escura ao redor da imagem do foguete com hover */
+.foguete-img-wrap {
+  background: linear-gradient(180deg, #0a1020 0%, #060c18 100%);
+  border: 1px solid var(--cor-borda);
+  border-radius: 6px;
+  
+  padding: 8px 16px; 
+  
+  display: inline-block;
+  width: 100%;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Efeito Hover na caixa da imagem */
+@media (hover: hover) {
+  .foguete-img-wrap:hover {
+    transform: scale(1.03);
+    filter: brightness(1.06);
+  }
+}
+
+
+.foguete-img {
+  width: 100%;
+  
+  max-width: 440px; 
+  
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 0 24px rgba(224, 90, 43, 0.3));
+}
+
+.foguete-subtitulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 14px;
+
+  transition: color 0.3s ease, -webkit-text-stroke 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Efeito Hover */
+@media (hover: hover) {
+  .foguete-subtitulo:hover {
+    color: transparent;
+    -webkit-text-stroke: 0.5px #ffffff;
+    text-shadow: none;
+  }
+}
+
+.secao-foguete p {
+  font-size: 0.97rem;
+  color: #aab8cc;
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+.secao-foguete strong {
+  color: #dce6f5;
+}
+
+/* --- Seção CÁPSULA ORION --- */
+.secao-orion {
+  background-color: var(--cor-media);
+}
+
+.orion-componentes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.orion-card {
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-left: 3px solid var(--cor-azul);
+  border-radius: 4px;
+  padding: 18px 22px;
+  text-align: justify;
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .orion-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border-color: rgba(255, 255, 255, 0.15);
+  }
+}
+
+.wrapper-img-superior {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--cor-borda);
+  background-color: #000;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Formato estilo Banner */
+.img-superior-secao {
+  width: 100%;
+  height: 320px; 
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  
+  /* Mantém a nitidez do arquivo */
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Hover */
+@media (hover: hover) {
+  .wrapper-img-superior:hover .img-superior-secao {
+    transform: scale(1.02);
+    filter: brightness(1.06);
+  }
+}
+
+/* --- Seção STARSHIP HLS --- */
+.secao-hls {
+  background-color: var(--cor-escura);
+}
+
+.hls-caracteristicas {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hls-card {
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-top: 3px solid var(--cor-acento);
+  border-radius: 4px;
+  padding: 22px;
+  text-align: justify;
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .hls-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Container para a imagem quando usada na lateral */
+.wrapper-img-lateral {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--cor-borda);
+  background-color: #000;
+  width: 100%;
+  display: inline-block;
+}
+
+/* Ajuste de formato vertical/quadrado para a lateral */
+.img-lateral-secao {
+  width: 100%;
+  height: auto;
+  max-height: 650px; /* Altura máxima para não esticar demais verticalmente */
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* Hover dinâmico herdado para a foto lateral */
+@media (hover: hover) {
+  .wrapper-img-lateral:hover .img-lateral-secao {
+    transform: scale(1.03);
+    filter: brightness(1.06);
+  }
+}
+
+/* --- Seção MISSÕES --- */
+.secao-missoes {
+  background-color: var(--cor-media);
+}
+
+/* --- Seção TRIPULAÇÃO --- */
+.secao-tripulacao {
+  background-color: var(--cor-escura);
+}
+
+/* Container da imagem principal para segurar o transbordo do zoom */
+.wrapper-img-principal {
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Estilo padrão da imagem */
+.img-principal-tripulacao {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+@media (hover: hover) {
+  .img-principal-tripulacao:hover {
+    transform: scale(1.03);
+    filter: brightness(1.06);
+  }
+}
+
+/* Card de astronauta */
+.card-astronauta {
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-top: 3px solid var(--cor-acento);
+  border-radius: 4px;
+  padding: 24px 20px;
+  height: 100%;
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease !important;
+  text-align: justify;
+}
+
+@media (hover: hover) {
+  .card-astronauta:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.astronauta-role {
+  font-family: var(--fonte-titulo);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cor-acento);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.astronauta-nome {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.astronauta-agencia {
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cor-azul);
+  margin-bottom: 12px;
+}
+
+.astronauta-desc {
+  font-size: 0.88rem;
+  color: #7a8aa8;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Estilização da foto dentro do card */
+.astronauta-foto {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* --- Seção LINHA DO TEMPO --- */
+.secao-timeline {
+  background-color: var(--cor-media);
+}
+
+/* --- Seção CONTATO --- */
+.secao-contato {
+  background-color: var(--cor-escura);
+}
+
+/* Texto auxiliar na seção de contato */
+.secao-contato .texto-aux {
+  font-size: 0.88rem;
+  color: var(--cor-texto-suave);
+  margin-top: 12px;
+  margin-bottom: 20px;
+}

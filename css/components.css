@@ -1,0 +1,481 @@
+/* =====================================================
+   components.css — Componentes reutilizáveis
+   Cards, badges, form, timeline, animações, etc.
+   ===================================================== */
+
+/* --- Cards numéricos (estatísticas) --- */
+.card-info {
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-bottom: 3px solid var(--cor-acento);
+  border-radius: 4px;
+  padding: 22px 14px;
+  text-align: center;
+
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease !important;
+}
+
+@media (hover: hover) {
+  .card-info:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.card-info .numero {
+  font-family: var(--fonte-titulo);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--cor-acento);
+  line-height: 1;
+}
+
+.card-info .descricao {
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+  margin-top: 6px;
+}
+
+/* --- Lista de componentes do foguete --- */
+.componentes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.componente-item {
+  display: flex;
+  flex-direction: column;
+  padding: 13px 16px;
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-left: 3px solid var(--cor-acento);
+  border-radius: 3px;
+
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease !important;
+}
+
+@media (hover: hover) {
+  .componente-item:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.componente-nome {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #dce6f5;
+  margin-bottom: 4px;
+}
+
+.componente-desc {
+  font-size: 0.85rem;
+  color: #7a8aa8;
+  line-height: 1.55;
+}
+
+/* --- Cards de Missões --- */
+.card-missao {
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  background-color: var(--cor-painel);
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease !important;
+  overflow: hidden;
+}
+
+@media (hover: hover) {
+  .card-missao:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.card-missao-header {
+  padding: 20px 20px 16px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.card-missao-header h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Número romano grande e transparente */
+.missao-numero {
+  font-family: var(--fonte-titulo);
+  font-size: 2.2rem;
+  font-weight: 800;
+  opacity: 0.3;
+  line-height: 1;
+}
+
+/* Cores de fundo dos headers — cada missão tem a sua */
+.header-azul    { background: linear-gradient(135deg, #1a3a6b, #0f2550); }
+.header-verde   { background: linear-gradient(135deg, #0f5132, #07301e); }
+.header-laranja { background: linear-gradient(135deg, #a0340f, #7a2508); }
+
+/* Corpo do card */
+.card-body {
+  font-size: 0.93rem;
+  color: #8090a8;
+  padding: 18px 20px;
+  background-color: var(--cor-painel);
+  border: none;
+  text-align: justify;
+}
+
+.card-body strong {
+  color: #c8d8f0;
+}
+
+/* Rodapé do card com o status */
+.card-footer-status {
+  background-color: rgba(0,0,0,0.2);
+  border-top: 1px solid var(--cor-borda);
+  padding: 12px 20px;
+  text-align: center;
+}
+
+/* --- Badges de status das missões --- */
+.status {
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.status-concluida { background-color: rgba(46, 204, 113, 0.15); color: #2ecc71; border: 1px solid rgba(46, 204, 113, 0.3); }
+.status-prevista  { background-color: rgba(58, 123, 213, 0.15); color: #6aaaf5; border: 1px solid rgba(58, 123, 213, 0.3); }
+.status-futura    { background-color: rgba(224, 90, 43, 0.15);  color: var(--cor-acento); border: 1px solid rgba(224, 90, 43, 0.3); }
+
+/* --- Linha do Tempo --- */
+.timeline {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Linha vertical à esquerda */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--cor-acento), var(--cor-borda));
+}
+
+.tl-item {
+  position: relative;
+  padding-left: 58px;
+  margin-bottom: 28px;
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease !important;
+}
+
+@media (hover: hover) {
+  .tl-item:hover .tl-conteudo {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Círculo marcador no ponto da timeline */
+.tl-ponto {
+  position: absolute;
+  left: 12px;
+  top: 6px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background-color: var(--cor-borda-clara);
+  border: 2px solid var(--cor-escura);
+  box-shadow: 0 0 0 2px var(--cor-borda-clara);
+  z-index: 1;
+}
+
+/* Itens de destaque (eventos principais) têm o ponto laranja */
+.tl-item.destaque .tl-ponto {
+  background-color: var(--cor-acento);
+  box-shadow: 0 0 0 2px var(--cor-acento), 0 0 12px rgba(224, 90, 43, 0.5);
+}
+
+/* Caixa de conteúdo de cada evento */
+.tl-conteudo {
+  background-color: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-left: 3px solid var(--cor-borda-clara);
+  border-radius: 3px;
+  padding: 14px 18px;
+  text-align: justify;
+  
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; 
+}
+
+.tl-item.destaque .tl-conteudo {
+  border-left-color: var(--cor-acento);
+}
+
+/* Data do evento */
+.tl-data {
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cor-acento);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.tl-conteudo h4 {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #dce6f5;
+  margin-bottom: 7px;
+}
+
+.tl-conteudo p {
+  font-size: 0.88rem;
+  color: #7a8aa8;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* --- Formulário de Contato --- */
+.form-label {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #aab8cc;
+}
+
+/* Override do Bootstrap para o tema escuro */
+.form-control {
+  background-color: var(--cor-painel) !important;
+  border: 1px solid var(--cor-borda-clara) !important;
+  border-radius: 2px !important;
+  color: #dce6f5 !important;
+  font-family: var(--fonte-corpo);
+  font-size: 0.93rem;
+  padding: 11px 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+  border-color: var(--cor-acento) !important;
+  box-shadow: 0 0 0 3px rgba(224, 90, 43, 0.15) !important;
+}
+
+/* Placeholder mais escuro */
+.form-control::placeholder {
+  color: #3a4a60;
+}
+
+/* Erro de validação */
+.form-control.is-invalid {
+  border-color: #e74c3c !important;
+}
+
+/* Mensagem de erro abaixo do campo */
+.invalid-feedback {
+  font-family: var(--fonte-titulo);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  color: #e74c3c;
+}
+
+/* Botão de enviar */
+.btn-enviar {
+  background-color: var(--cor-acento);
+  color: #fff;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border: none;
+  padding: 14px 0;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.btn-enviar:hover {
+  background-color: var(--cor-acento-claro);
+}
+
+/* Alerta de sucesso após enviar */
+.alerta-sucesso {
+  background-color: rgba(46, 204, 113, 0.1);
+  color: #2ecc71;
+  border: 1px solid rgba(46, 204, 113, 0.3);
+  border-radius: 3px;
+  padding: 12px 16px;
+  font-family: var(--fonte-titulo);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* --- Banco de dados de registros --- */
+.db-lista {
+  max-height: 480px;
+  overflow-y: auto;
+  /* Scrollbar customizada para combinar com o tema */
+  scrollbar-width: thin;
+  scrollbar-color: var(--cor-borda-clara) transparent;
+}
+
+.db-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.db-contagem {
+  font-family: var(--fonte-titulo);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+}
+
+.btn-limpar {
+  background: transparent;
+  border: 1px solid var(--cor-borda-clara);
+  color: var(--cor-texto-suave);
+  font-family: var(--fonte-titulo);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-limpar:hover {
+  border-color: var(--cor-acento);
+  color: var(--cor-acento);
+}
+
+/* Texto quando não há registros */
+.db-vazio {
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  color: #2a3a50;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 28px 0;
+  border: 1px dashed var(--cor-borda);
+  border-radius: 3px;
+}
+
+/* Card individual de registro salvo */
+.db-card {
+  background: var(--cor-painel);
+  border: 1px solid var(--cor-borda);
+  border-left: 3px solid var(--cor-acento);
+  border-radius: 3px;
+  padding: 13px 16px;
+  margin-bottom: 10px;
+}
+
+.db-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.db-card-nome {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #dce6f5;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.db-card-data {
+  font-family: var(--fonte-titulo);
+  font-size: 0.7rem;
+  color: #3a4a60;
+  letter-spacing: 0.05em;
+}
+
+.db-card-email {
+  font-size: 0.82rem;
+  color: var(--cor-acento);
+  margin-bottom: 4px;
+}
+
+.db-card-assunto {
+  font-family: var(--fonte-titulo);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7a8aa8;
+  margin-bottom: 6px;
+}
+
+.db-card-msg {
+  font-size: 0.85rem;
+  color: #5a6a80;
+  line-height: 1.5;
+}
+
+/* --- Animação de entrada (fade + subida) --- */
+/*
+  Elementos começam invisíveis e levemente abaixo do lugar.
+  Quando entram na tela (via IntersectionObserver no JS), 
+  recebem a classe "visivel" e animam para a posição final.
+*/
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Atraso escalonado para elementos dentro da mesma seção */
+.fade-in[style*="--delay"] {
+  transition-delay: calc(var(--delay, 0) * 100ms);
+}

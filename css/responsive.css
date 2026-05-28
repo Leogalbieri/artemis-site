@@ -1,0 +1,24 @@
+/* =====================================================
+   responsive.css — Ajustes para telas menores
+   ===================================================== */
+
+/* Tablets e telas médias */
+@media (max-width: 768px) {
+  .hero-title      { font-size: 4.5rem; }
+  .titulo-secao    { font-size: 1.7rem; }
+  .integrantes-grid { gap: 12px 0; }
+  
+  /* Timeline ocupa toda a largura em mobile */
+  .timeline { max-width: 100%; }
+}
+
+/* Celulares pequenos */
+@media (max-width: 576px) {
+  .hero-section  { min-height: auto; }
+  .hero-content  { padding: 70px 0 50px; }
+  .titulo-secao  { font-size: 1.4rem; }
+  .hero-title    { font-size: 3.6rem; }
+
+  /* Cards lado a lado ficam empilhados */
+  .card-missao   { margin-bottom: 16px; }
+}
